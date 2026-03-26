@@ -1,0 +1,7 @@
+project_id = "mlarlisdiuptlcyesrxs"
+
+[functions.analyze-pft]
+verify_jwt = false
+
+[functions.extract-pdf]
+verify_jwt = false
